@@ -1,0 +1,29 @@
+{
+  "name": "weekly-post-review",
+  "version": "1.0.0",
+  "description": "Reviews last week's posts on every connected account, ranks them with the platforms' own numbers, finds the best times, drafts next week's posts and schedules only the ones you approve.",
+  "author": {
+    "name": "Schedchie",
+    "email": "support@schedchie.com",
+    "url": "https://www.schedchie.com"
+  },
+  "homepage": "https://github.com/schedchie/weekly-post-review",
+  "repository": "https://github.com/schedchie/weekly-post-review",
+  "license": "MIT",
+  "keywords": [
+    "social-media",
+    "analytics",
+    "weekly-review",
+    "scheduling",
+    "skill"
+  ],
+  "supportUrl": "https://www.schedchie.com/contact",
+  "privacyPolicyUrl": "https://www.schedchie.com/privacy",
+  "termsOfServiceUrl": "https://www.schedchie.com/terms",
+  "mcpServers": {
+    "schedchie": {
+      "type": "http",
+      "url": "https://mcp.schedchie.com/mcp"
+    }
+  }
+}

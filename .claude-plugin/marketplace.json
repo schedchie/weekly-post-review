@@ -1,0 +1,17 @@
+{
+  "name": "weekly-post-review",
+  "owner": {
+    "name": "Schedchie",
+    "email": "support@schedchie.com"
+  },
+  "metadata": {
+    "description": "Weekly post review: a Claude skill that reviews last week's social media posts and drafts next week's."
+  },
+  "plugins": [
+    {
+      "name": "weekly-post-review",
+      "source": "./",
+      "description": "Reviews last week's posts on every connected account, ranks them with the platforms' own numbers, finds the best times, drafts next week's posts and schedules only the ones you approve."
+    }
+  ]
+}
